@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(mkdir -p /Users/aris/WEB_testi/.claude)",
+      "Bash(sed -i '' 's/text-blue-600/text-accent-500/g' components/layout/Navbar.tsx components/layout/Footer.tsx)",
+      "Bash(sed -i '' 's/text-blue-300/text-accent-400/g' app/page.tsx)",
+      "Bash(sed -i '' 's/text-blue-500/text-accent-500/g' app/tentang/page.tsx app/kontak/page.tsx app/menu/page.tsx components/ui/SectionPlaceholder.tsx)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{content_type}\\\\n\" \"https://images.unsplash.com/photo-1587734195503-904fca47e0b9?q=80&w=1000&auto=format&fit=crop\")",
+      "Bash(mkdir -p /Users/aris/WEB_testi/public/images)",
+      "Bash(curl -sL -o hero-coffee.jpg \"https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=1600&auto=format&fit=crop\")",
+      "Bash(curl -sL -o about-roasting.jpg \"https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1400&auto=format&fit=crop\")"
+    ]
+  }
+}
